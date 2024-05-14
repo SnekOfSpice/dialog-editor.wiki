@@ -24,7 +24,7 @@ A simple visual novel-style layout may look like this:
 
 
 
-You will also see the `Handler` node. It inherits from `InstructionHandler` and cannot be omitted, even if you do not use instructions in your game. For the simplest version, add a blank `Node` and give it the `InstructionHandler.gd` script. For usage of instructions, head to [Quick Start Guide - Instructions](link here).
+You will also see the `Handler` node. It inherits from `InstructionHandler` and cannot be omitted, even if you do not use instructions in your game. For the simplest version, add a blank `Node` and give it the `InstructionHandler.gd` script. For usage of instructions, head to [here](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction).
 
 # Controlling the gamestate
 ## Starting to read the dialog
