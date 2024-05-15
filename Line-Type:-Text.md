@@ -1,0 +1,54 @@
+# Text Syntax in the Editor
+
+Lines of the Text type are what determines the bulk of the text that will be displayed in your game.
+
+## Actor Names
+All text displayed needs to be allocated to an actor / speaker. To create those, go to Dropdowns in the Setup menu.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/e7ec5cf2-5461-4ab9-8154-ee85b06ddc17)
+
+Name a dropdown to the key you want to use to address your actors, e.g. characters, and enter the different values you'll need. Note that these are internal keys, and the names that actually get displayed to the player can be overridden [at a later point in time](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#name-setup).
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/9f349078-d3c8-4b0d-8b7c-ca46da236e34)
+
+Then, head over to the DialogSyntax tab, and select the dropdown you just created to be the speaking dropdown, using the radio buttons to the right.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/07a36420-f649-4883-8e3d-938ad5d45499)
+
+Now you're ready to start writing text. Add a line of Text type, and you will be prompted with the text completion for the characters you declared.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/1cac4777-af09-433a-9d7a-ef631049e4c2)
+
+The syntax is the following: Newline characters do not get interpreted as line breaks. Instead, when you hit enter, a new symbol sequence will be created (`[]>`) to denote a new speaking part.
+```
+[]>narrator: It was once upon a time, that there was a lone programmer. They were really gay.
+[]>character1: I am super gay.
+```
+This would already be sufficient to display text in your game.
+
+## Dialog Arguments
+
+Additionally to the names of actors, you can also pass different arguments for each spoken line of text.
+
+Configuring which dropdowns are treated as dialog arguments can also be adjusted in the DialogSyntax tab of the Dropdowns menu.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/c7e19c79-fc08-418a-9548-e9d1b405cd09)
+
+When you move the cursor behind the colon `:` after the actor, and enter a curly brace `{`, you can enter dialog arguments. This can be used to e.g. give your characters varying emotions as they speak. See [Using Event Signals](link).
+
+![dialog_args](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/102366ce-f126-4e20-ae89-eb9a0125df22)
+
+
+## Inline Tags
+Additionally, several inline tags can be used to create more dynamic text.
+### BBCode
+Typing a square bracket `[` will prompt you with different [BBCode tags](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html).
+
+### Other
+Typing an angle bracket `<` will instead give you other dynamic options.
+- `<lc>` Line Clear: Break up text spoken by the same character.
+- `<ap>` Auto-Pause: Make the LineReader pause for a set amount of seconds.
+- `<mp>` Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
+- `<var:VARNAME>` Evaluated Variable: Inserts the string representation of InlineEvaluator.VARNAME
+- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator and inserts the result. Takes in any number of arguments.
+- `<name:NAME>` Evaluated Name: Inserts the value of key NAME in the name map.
