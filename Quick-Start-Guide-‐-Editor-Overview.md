@@ -35,6 +35,11 @@ Upon activating the plugin, you will find a new button in the top right corner o
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/954b30c2-08a1-48c4-9908-a54053b831b5)
 
+# Setting up the document
+**MANDATORY:** [Basic text setup](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text#actor-names)
+
+The rest is optional:
+- [Setting up instructions](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction#creating-instructions)
 
 # Exporting
 Save the file somewhere in your project. Then head to [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) to see how to display your work in-game.
