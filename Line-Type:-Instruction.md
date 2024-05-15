@@ -35,10 +35,10 @@ You can also edit the number, names, and types of any arguments. This may lead t
 
 
 # Instructions in the Parser
-As mentioned in the [LineReader Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#mandatory-references), to make the instructions do something and the project be able to run, you need to set a Handler node.
+As mentioned in the [LineReader Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#mandatory-references), to make the instructions do something and the project be able to run, you need to set an `InstructionHandler` node.
 
 
 ## Handling Instructions
-The handler node needs to implement ``func execute(instruction_name, args) -> bool:`` to work. See the in-engine documentation of ``InstructionHandler.execute()`` for more detail.
+The handler node needs to implement ``func execute(instruction_name, args) -> bool:`` to work. See the in-engine documentation (`F1`) of ``InstructionHandler.execute()`` for more detail.
 
 Within the function body, you need to handle calls to the rest of the game architecture yourself.
