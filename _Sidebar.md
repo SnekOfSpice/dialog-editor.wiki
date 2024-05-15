@@ -5,3 +5,4 @@
 ***
 **Interactivity and Reactivity**
 - [Using ParserEvent Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals)
+- [InlineEvaluator] (https://github.com/SnekOfSpice/dialog-editor/wiki/InlineEvaluator)
