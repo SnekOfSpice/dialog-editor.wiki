@@ -34,7 +34,7 @@ Configuring which dropdowns are treated as dialog arguments can also be adjusted
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/c7e19c79-fc08-418a-9548-e9d1b405cd09)
 
-When you move the cursor behind the colon `:` after the actor, and enter a curly brace `{`, you can enter dialog arguments. This can be used to e.g. give your characters varying emotions as they speak. See [Using Event Signals](link).
+When you move the cursor behind the colon `:` after the actor, and enter a curly brace `{`, you can enter dialog arguments. This can be used to e.g. give your characters varying emotions as they speak. See [Using Event Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals).
 
 ![dialog_args](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/102366ce-f126-4e20-ae89-eb9a0125df22)
 
