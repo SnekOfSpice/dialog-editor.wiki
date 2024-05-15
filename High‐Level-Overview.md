@@ -1,3 +1,6 @@
+# Editor & Parser
+DIISIS has two core components: An [editor](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to create a JSON file. That file is then parser by a [Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) and displayed with a dedicated LineReader node.
+
 # Pages & Lines
 DIISIS is structured into Pages and Lines. These are rough guides for laying out the structure of your document. Generally, you want to use pages for isolated scenes, then fill them with lines.
 
