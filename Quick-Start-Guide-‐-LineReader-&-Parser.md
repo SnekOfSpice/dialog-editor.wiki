@@ -1,4 +1,4 @@
-Once you have [created your dialog](link here), it is time to put it into the game.
+Once you have [created your dialog](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview), it is time to put it into the game.
 
 # Configuring your project
 ## Configuring Parser
