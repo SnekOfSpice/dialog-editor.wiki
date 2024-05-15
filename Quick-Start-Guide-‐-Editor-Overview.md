@@ -25,6 +25,16 @@ Upon activating the plugin, you will find a new button in the top right corner o
 
 ## Line Controls
 
+1. Move line (use shift to move across folders)
+1. Add line above/below: Inserts a new line of the selected line type
+1. Set the [header](link coming soon) data for this line
+1. Edit [facts and conditionals](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview#facts--conditionals)
+1. Select & Action menu (copy, cut, paste)
+1. Move line to a specified index on the page
+1. Delete line
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/954b30c2-08a1-48c4-9908-a54053b831b5)
+
 
 # Exporting
 Save the file somewhere in your project. Then head to [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) to see how to display your work in-game.
