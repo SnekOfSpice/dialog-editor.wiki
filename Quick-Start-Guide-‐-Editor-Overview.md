@@ -43,3 +43,5 @@ The rest is optional:
 
 # Exporting
 Save the file somewhere in your project. Then head to [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) to see how to display your work in-game.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/cc944756-3bfd-4b38-a712-b48a1de6bb5c)
