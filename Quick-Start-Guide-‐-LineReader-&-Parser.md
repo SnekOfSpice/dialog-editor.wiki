@@ -8,7 +8,7 @@ Once you have [created your dialog](link here), it is time to put it into the ga
 `LineReader` is the other part of this equasion. It is a node you can add with `CTRL + A` like any other node. Add it to the scene where you want the text from your file to be read in.
 
 ### Name Setup
-When a new character starts speaking, the `name_label` will need to be upadted accordingly. For simplicity of overrides, the line reader offers a `name_map`, which should have `String` as both key and value. Keys should be the raw internal strings used in the dialog syntax dropdown, and the Value is the string you want to appear in the label.
+When a new character starts speaking, the `name_label` will need to be upadted accordingly. For simplicity of overrides, the line reader offers a `name_map`, which should have `String` as both key and value. Keys should be the raw internal strings used in the [dialog syntax dropdown](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text#actor-names), and the value is the string you want to appear in the label.
 
 If no override is found, the raw string will be displayed.
 
