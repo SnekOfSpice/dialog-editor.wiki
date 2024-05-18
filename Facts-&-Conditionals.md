@@ -72,7 +72,7 @@ Using the Setup -> Facts menu, you can get an overview of all facts that you hav
 
 Additionally, you can rename and delete facts again.
 
-Page indices with an `i` are pages on which the fact is bound to the page itself.
+Page indices with an ![fact-on-page](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/6bb0d932-505f-4dea-a69a-a2c638b9867b) are pages on which the fact is bound to the page itself.
 
 You can go to any item that has a fact by clicking on the address in the lower half, and then using the "go to" button to the right.
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/7009c7c5-4368-492e-b8de-714a33c989b1)
