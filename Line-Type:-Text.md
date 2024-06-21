@@ -5,11 +5,11 @@ Lines of the Text type are what determines the bulk of the text that will be dis
 ## Actor Names
 All text displayed needs to be allocated to an actor / speaker. To create those, go to Dropdowns in the Setup menu.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/e7ec5cf2-5461-4ab9-8154-ee85b06ddc17)
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/955affc4-3abc-4ea8-ae8d-303c588c037f)
 
 Name a dropdown to the key you want to use to address your actors, e.g. characters, and enter the different values you'll need. Note that these are internal keys, and the names that actually get displayed to the player can be overridden [at a later point in time](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#name-setup).
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/9f349078-d3c8-4b0d-8b7c-ca46da236e34)
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/cac40ca1-29ad-4aaf-b2cc-c1d3e6878821)
 
 Then, head over to the DialogSyntax tab, and select the dropdown you just created to be the speaking dropdown, using the radio buttons to the right.
 
@@ -17,7 +17,7 @@ Then, head over to the DialogSyntax tab, and select the dropdown you just create
 
 Now you're ready to start writing text. Add a line of Text type, and you will be prompted with the text completion for the characters you declared.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/1cac4777-af09-433a-9d7a-ef631049e4c2)
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/998e2a83-ab8f-4859-b8b0-6d5ac4f1bb09)
 
 The syntax is the following: Newline characters do not get interpreted as line breaks. Instead, when you hit enter, a new symbol sequence will be created (`[]>`) to denote a new speaking part.
 ```
@@ -42,7 +42,7 @@ When you move the cursor behind the colon `:` after the actor, and enter a curly
 ## Inline Tags
 Additionally, several inline tags can be used to create more dynamic text.
 ### BBCode
-Typing a square bracket `[` will prompt you with different [BBCode tags](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html).
+Typing a square bracket `[` will prompt you with different [BBCode tags](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html). The code completion is not exhaustive and all text offers full BBCode support. You can escape BBCode tags with a backslash `\`.
 
 ### Other
 Typing an angle bracket `<` will instead give you other dynamic options.
@@ -50,5 +50,7 @@ Typing an angle bracket `<` will instead give you other dynamic options.
 - `<ap>` Auto-Pause: Make the LineReader pause for a set amount of seconds.
 - `<mp>` Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
 - `<var:VARNAME>` Evaluated Variable: Inserts the string representation of InlineEvaluator.VARNAME
-- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator and inserts the result. Takes in any number of arguments.
+- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator at the start and inserts the result. Takes in any number of arguments.
+- `<call:FUNCNAME,arg1,arg2>` Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
 - `<name:NAME>` Evaluated Name: Inserts the value of key NAME in the name map.
+- `<strpos>` String Position: Gets replaced with a blank string. When the line starts getting read, the `ParserEvents.notify_string_positions` signal will contain an array of ints that correspond to the marked positions.
