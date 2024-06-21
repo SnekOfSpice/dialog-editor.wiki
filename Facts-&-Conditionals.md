@@ -4,11 +4,21 @@ Facts are booleans within your worldstate. They can be a character becoming know
 # Creating Facts
 Facts can be created / declared as you need them. When you open a fact container (you may need to toggle the check button), you can add facts. Give them a name, and the value they should *become* when that position in the dialog is reached. The message below a new fact simply informs you that the fact will be defaulted to the other value, so you get a meaningful change in worldstate for that fact.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/31071f86-aac0-44a8-bae2-63559bb2a0a8)
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/041c762f-c751-4c08-865c-7b20f9aad725)
 
 As an example, you may want to have the player character know of the color orange at some point. You declare `player.knows_orange` with `true`. Because the player doesn't know orange before that point, DIISIS will start the first page with `player.knows_orange` set to `false`.
 
 Facts can be named any string, are case-sentive, and cannot share names.
+
+## Fact Data Types
+Facts can be either boolean (true/false) or integer. To change the data type, use the dropdown on the left.
+
+### Boolean
+Click the checkbox to change the value the fact will become when that place in the file is reached.
+
+### Integer
+Integers start out at 0, and have two modes. Set (=) sets the value. Add (+) changes the value by the specified amount. Negative numbers are allowed. Click the button to toggle between the two modes.
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/9b31c4bc-d12b-4b08-9632-fedc129322bd)
 
 
 # Placing Facts
@@ -68,13 +78,14 @@ Assuming `auto_switch` is checked, the choice option will simply go to its targe
 # Editing Facts
 Using the Setup -> Facts menu, you can get an overview of all facts that you have declared at any point in your project.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/a6f55a22-f696-453a-96fe-a032ad8043e2)
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/7f8c362a-5bf9-4539-8741-8ba5a906875e)
 
 Additionally, you can rename and delete facts again.
 
 Page indices with an ![fact-on-page](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/6bb0d932-505f-4dea-a69a-a2c638b9867b) are pages on which the fact is bound to the page itself.
 
-You can go to any item that has a fact by clicking on the address in the lower half, and then using the "go to" button to the right.
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/7009c7c5-4368-492e-b8de-714a33c989b1)
+You can go to any item that has a fact by clicking on the address in the lower half, and then using the "go to" button to the right. Alternatively, you can double-click on the address.
+
+![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/c5346941-ab0f-43ec-a782-7c3c90c86e69)
 
 
