@@ -40,6 +40,6 @@ The rest is optional:
 - [Setting up instructions](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction#creating-instructions)
 
 # Exporting
-Save the file somewhere in your project. Then head to [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) to see how to display your work in-game.
+Save the file somewhere in your project. This will automatically cause it to become the file that will be used by DIISIS. Head to [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser) to see how to display your work in-game.
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/934a59f6-68d1-48a3-bb0a-3663445fd59a)
