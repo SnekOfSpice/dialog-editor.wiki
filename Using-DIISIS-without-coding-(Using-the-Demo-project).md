@@ -2,7 +2,7 @@ In the [demo branch](https://github.com/SnekOfSpice/dialog-editor/tree/demo), yo
 
 # Learning DIISIS
 
-Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor. Once you are comfortable and have written a few lines, set up the Parser in two steps described [here](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#configuring-parser)!
+Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor.
 
 # Demo Structure
 ## autoloads
