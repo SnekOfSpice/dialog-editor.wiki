@@ -3,11 +3,11 @@
 Lines of the Text type are what determines the bulk of the text that will be displayed in your game.
 
 ## Actor Names
-All text displayed needs to be allocated to an actor / speaker. To create those, go to Dropdowns in the Setup menu.
+All text displayed needs to be allocated to an actor / speaker / character / whatever. To create those, go to Dropdowns in the Setup menu.
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/955affc4-3abc-4ea8-ae8d-303c588c037f)
 
-Name a dropdown to the key you want to use to address your actors, e.g. characters, and enter the different values you'll need. Note that these are internal keys, and the names that actually get displayed to the player can be overridden [at a later point in time](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#name-setup).
+Name a dropdown to the key you want to use to address your actors, e.g. "characters", and enter the different values you'll need. Note that these are internal keys, and the names that actually get displayed to the player can be overridden [at a later point in time](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser#name-setup).
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/cac40ca1-29ad-4aaf-b2cc-c1d3e6878821)
 
@@ -34,7 +34,7 @@ Configuring which dropdowns are treated as dialog arguments can also be adjusted
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/c7e19c79-fc08-418a-9548-e9d1b405cd09)
 
-When you move the cursor behind the colon `:` after the actor, and enter a curly brace `{`, you can enter dialog arguments. This can be used to e.g. give your characters varying emotions as they speak. See [Using Event Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals).
+When you move the cursor in front of the colon `:` after the actor, and enter a curly brace `{`, you can enter dialog arguments. This can be used to e.g. give your characters varying emotions as they speak. See [Using Event Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals).
 
 ![dialog_args](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/102366ce-f126-4e20-ae89-eb9a0125df22)
 
@@ -50,7 +50,7 @@ Typing an angle bracket `<` will instead give you other dynamic options.
 - `<ap>` Auto-Pause: Make the LineReader pause for a set amount of seconds.
 - `<mp>` Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
 - `<var:VARNAME>` Evaluated Variable: Inserts the string representation of InlineEvaluator.VARNAME
-- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator at the start and inserts the result. Takes in any number of arguments.
+- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator at the start and inserts the result. Takes in any number of arguments. Functions called this way should return a String.
 - `<call:FUNCNAME,arg1,arg2>` Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
 - `<name:NAME>` Evaluated Name: Inserts the value of key NAME in the name map.
 - `<strpos>` String Position: Gets replaced with a blank string. When the line starts getting read, the `ParserEvents.notify_string_positions` signal will contain an array of ints that correspond to the marked positions.
