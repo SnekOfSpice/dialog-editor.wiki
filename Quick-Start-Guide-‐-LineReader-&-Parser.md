@@ -2,7 +2,9 @@ Once you have [created your dialog](https://github.com/SnekOfSpice/dialog-editor
 
 # Configuring your project
 ## Configuring Parser
-`Parser` is an AutoLoad that will need to be configured by you. It is located at `res://addons/diisis/parser/autoload/parser.tscn`. The only mandatory parameter you need to configure is `source_file`. Enter the path to the file output by the dialog editor there.
+`Parser` is an AutoLoad can be configured by you. It is located at `res://addons/diisis/parser/autoload/parser.tscn`. Implicitly, when you save a file, the parser will automatically read that file (bound by Godot project). You can override this with any DIISIS-Generated file however if you set `source_file_override`.
+
+Here you can also adapt the look of the history.
 
 ## Configuring LineReader
 `LineReader` is the other part of this equasion. It is a node you can add with `CTRL + A` like any other node. Add it to the scene where you want the text from your file to be read in.
