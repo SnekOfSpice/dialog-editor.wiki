@@ -77,4 +77,4 @@ Call these with [instruction lines](https://github.com/SnekOfSpice/dialog-editor
 - set_background: sets visual background
 - set_bgm: sets background music
 - set_text_style: switches the text style (ToBottom or ToCharacter)
-- show_cg: shows a CG. `continue_dialog_through_cg` determines if the CG is overlaid completely and blocks the dialog, or shown between characters and background (has to be cleared with hide_cg then)
+- show_cg: shows a CG. `continue_dialog_through_cg` determines if the CG is overlaid completely and blocks the dialog, or only blocks characters and background, with the UI still visible (has to be cleared with hide_cg then)
