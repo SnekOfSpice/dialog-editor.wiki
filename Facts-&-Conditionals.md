@@ -1,5 +1,5 @@
 # Overview
-Facts are booleans within your worldstate. They can be a character becoming known, or the player learning a key piece of information.
+Facts are variables within your worldstate. They can be a character becoming known, or the player learning a key piece of information.
 
 # Creating Facts
 Facts can be created / declared as you need them. When you open a fact container (you may need to toggle the check button), you can add facts. Give them a name, and the value they should *become* when that position in the dialog is reached. The message below a new fact simply informs you that the fact will be defaulted to the other value, so you get a meaningful change in worldstate for that fact.
@@ -42,7 +42,7 @@ Choice-bound facts become set when a choice gets pressed, or it triggers an auto
 
 
 ## In Code
-Lastly, the `Parser` autoload provides the function `change_fact()`. This can be called from anywhere in the project, and will set the fact to the desired boolean value.
+Lastly, the `Parser` autoload provides the function `change_fact()`. This can be called from anywhere in the project, and will set the fact to the desired value.
 
 # Conditionals
 
@@ -82,7 +82,7 @@ Using the Setup -> Facts menu, you can get an overview of all facts that you hav
 
 Additionally, you can rename and delete facts again.
 
-Page indices with an ![fact-on-page](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/6bb0d932-505f-4dea-a69a-a2c638b9867b) are pages on which the fact is bound to the page itself.
+Page indices with a filled purple circle ![fact-on-page](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/6bb0d932-505f-4dea-a69a-a2c638b9867b) are pages on which the fact is bound to the page itself.
 
 You can go to any item that has a fact by clicking on the address in the lower half, and then using the "go to" button to the right. Alternatively, you can double-click on the address.
 
