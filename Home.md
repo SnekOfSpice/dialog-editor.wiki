@@ -6,4 +6,4 @@ This repository comes with a **[Demo Project](https://github.com/SnekOfSpice/dia
 
 If you want to do more bespoke or complex things however, you will also find help in your endeavors here. At its core, DIISIS is aimed at developers that are comfortable with using Godot as an engine. If you have never created a project in Godot, I would recommend doing that first as you need to handle some (but not many) systems yourself that you might expect to be included in other dialog systems. This tradeoff comes with the upside of being able to be arbitrarily integrated into any UI or game structure you build.
 
-Use the sidebar to get started :3
+Use the sidebar to get started and get the plugin [here](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin) :3
