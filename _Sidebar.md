@@ -1,3 +1,5 @@
+🌟 [Get the plugin in Godot!](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
+***
 💖[Using DIISIS without coding](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-DIISIS-without-coding-(Using-the-Demo-project))
 ***
 📈**Getting Started**
