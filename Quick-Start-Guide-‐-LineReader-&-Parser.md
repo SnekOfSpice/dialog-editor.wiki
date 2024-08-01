@@ -2,7 +2,7 @@ Once you have [created your dialog](https://github.com/SnekOfSpice/dialog-editor
 
 # Configuring your project
 ## Configuring Parser
-`Parser` is an AutoLoad can be configured by you. It is located at `res://addons/diisis/parser/autoload/parser.tscn`. Implicitly, when you save a file, the parser will automatically read that file (bound by Godot project). You can override this with any DIISIS-Generated file however if you set `source_file_override`.
+`Parser` is an AutoLoad can be configured by you. It is located at `res://addons/diisis/parser/autoload/parser.tscn`. Implicitly, when you save a file, the parser will automatically read that file (bound by Godot project). You can override this with any DIISIS-Generated file however if you set `source_file_override`. Note that this can break things if other output files include instructions you have not defined.
 
 Here you can also adapt the look of the history.
 
