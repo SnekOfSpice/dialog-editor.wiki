@@ -54,3 +54,4 @@ Typing an angle bracket `<` will instead give you other dynamic options.
 - `<call:FUNCNAME,arg1,arg2>` Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
 - `<name:NAME>` Evaluated Name: Inserts the value of key NAME in the name map.
 - `<strpos>` String Position: Gets replaced with a blank string. When the line starts getting read, the `ParserEvents.notify_string_positions` signal will contain an array of ints that correspond to the marked positions.
+- `<advance>` Force Advance: Will advance LineReader immediately upon finishing a line of text. Can be used for pacing or to simulate characters cutting each other off. Only works when put at the end of a line of text. (Either before a new speaking part begins with `[]>` or before a `<lc>` tag)
