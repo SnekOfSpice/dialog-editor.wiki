@@ -30,9 +30,6 @@ If you declare new assets here, they have to be a character-exact match (but not
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/8424e8ea-d1d0-4c90-8b7a-9603efa95086)
 
 
-### diisis_integration
-This folder comes exclusively with the plugin when you download it. It includes some files to make your life easier. ``instructions.json`` can be imported in the [Instructions window](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction#creating-instructions) and will automatically include a few helpful instructions for your visual novel. The other two scripts are used for the same purpose but they're referenced where they need to be already, so no need to touch them.
-
 
 ### game_world, options and sound
 These are not really meant to be drilled into. Feel free to look around, but you don't need to adapt them.
@@ -58,6 +55,8 @@ Within the `sprites` folder, you will find all the emotions that the characters 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/dfc299aa-660b-4a16-ab91-408d75120055)
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/f61f8ce7-2521-4fd0-a607-7bc429f06093)
 
+## diisis_integration
+This folder comes exclusively with the plugin when you download it. It includes some files to make your life easier. ``instructions.json`` can be imported in the [Instructions window](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction#creating-instructions) and will automatically include a few helpful instructions for your visual novel. The other two scripts are used for the same purpose but they're referenced where they need to be already, so no need to touch them.
 
 ## screens
 Screens are like menus. Only one of them can be active at a time, and they can be closed with escape or mouse input. Here you have e.g. an options menu or the content warning notice.
