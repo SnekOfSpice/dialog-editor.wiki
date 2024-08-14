@@ -2,9 +2,9 @@
 There are two ways to get a first project up and running. The **template** and the **demo**.
 
 ## Template
-Upon [downloading the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin), create a folder in ``res://`` called ``game``. Then, drag all of the files contained in ``addons/diisis/templates/visual_novel`` into that new folder. This is now a blank state of a project that you can get started in. If it is not set, ``stages/scene_root.tscn`` should be your main scene.
+Upon [downloading the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin), create a folder in ``res://`` called ``game``. Then, drag all of the files contained in ``addons/diisis/templates/visual_novel`` into that new folder. This is now a blank state of a project that you can get started in. 
 
-Add all the autoload **scenes** (``.tscn`` files) to your autoloads.
+Check out [Setting up the visual novel template](https://github.com/SnekOfSpice/dialog-editor/wiki/Setting-up-the-visual-novel-template) to make sure the project runs correctly.
 
 ## Demo
 Alternatively, if you want a project that already includes things such as backgrounds and choices to use as reference, consider the demo.
