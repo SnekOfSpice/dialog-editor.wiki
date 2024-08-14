@@ -1,0 +1,4 @@
+- If it is not set, ``stages/scene_root.tscn`` should be your main scene.
+- Add all the autoload **scenes** (``.tscn`` files) to your autoloads.
+- All ``Character`` nodes need to connected to ``GameStage.remove_blocker()`` **manually**.
+- ``GameStage.blockers`` needs to be adjusted to be 1 + the number of characters
