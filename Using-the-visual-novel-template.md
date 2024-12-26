@@ -1,21 +1,16 @@
-# No-Code Approaches
-There are two ways to get a first project up and running. The **template** and the **demo**.
+# Template
+I've used DIISIS in several personal projects ([ex1](https://snekofspice.itch.io/curse-you-entropia) [ex2](https://snekofspice.itch.io/she-was-swallowed-by-the-sun) [ex3](https://snekofspice.itch.io/growing-up)). This template will give you the same game structure as those visual novels, so you don't have to hassle with any coding.
 
-## Template
-Upon [downloading the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin), create a folder in ``res://`` called ``game``. Then, drag all of the files contained in ``addons/diisis/templates/visual_novel`` into that new folder. This is now a blank state of a project that you can get started in. 
+Upon [downloading the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin), create a folder in ``res://`` called ``game``. Then, drag all of the files contained in ``addons/diisis/templates/visual_novel`` into that new folder. The contents of this folder already contain a minimum project so you can see how a DIISIS file controls the flow of dialogue.
 
 Check out [Setting up the visual novel template](https://github.com/SnekOfSpice/dialog-editor/wiki/Setting-up-the-visual-novel-template) to make sure the project runs correctly.
-
-## Demo
-Alternatively, if you want a project that already includes things such as backgrounds and choices to use as reference, consider the demo.
-In the [main branch](https://github.com/SnekOfSpice/dialog-editor/tree/main), you will find the `game` [folder](https://github.com/SnekOfSpice/dialog-editor/tree/main/game). Contained within, there is a basic project you can use and adapt to make your own visual novel without any coding experience.
 
 # Learning DIISIS
 
 Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor.
 
 # Visual Novel Structure
-Regardless of if you use the main branch demo or the template, the structure is (largely) the same. This section explains all the different folders and scenes contained within.
+This section explains all the different folders and scenes contained within.
 
 ## autoloads
 
@@ -24,7 +19,7 @@ The demo project comes with some autoload singletons.
 ### const
 `CONST` is a simple container that holds paths to all of your assets. All asset types are defined by a root they all have to share, and their name within that root folder. If you want to add more screens, backgrounds, sounds, sfx, or stages, this is where you reference them.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/813c9e8c-589c-4cba-b583-62a641978d92)
+![grafik](https://github.com/user-attachments/assets/fa0d8e86-04e1-4270-9865-11e9f6772edb)
 
 If you declare new assets here, they have to be a character-exact match (but not case-exact) to the string you pass in the provided functions in DIISIS.
 
@@ -35,6 +30,11 @@ If you declare new assets here, they have to be a character-exact match (but not
 
 ### game_world, options and sound
 These are not really meant to be drilled into. Feel free to look around, but you don't need to adapt them.
+
+``Options`` determines the default behavior for settings though.
+
+![grafik](https://github.com/user-attachments/assets/f587dcdf-4060-478f-9578-40cc7b75c89c)
+
 
 ## backgrounds
 Backgrounds are .png or .tscn files that can be switched to with certain [instructions](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction) in DIISIS.
@@ -83,12 +83,4 @@ A folder I use for various icons, fonts, themes, etc.
 ## DIISIS instructions
 Call these with [instruction lines](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction) to do typical visual novel stuff.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/d0d61a62-4d8a-49c0-ab6d-bfb7f3a9dffb)
-
-- black_fade: fades to black. use `fade_in` or `fade_out` of `0.0` to instantly snap to/from black.
-- hide_cg: hides any active CG
-- play_sfx: plays SFX of that same name
-- set_background: sets visual background
-- set_bgm: sets background music
-- set_text_style: switches the text style (ToBottom or ToCharacter)
-- show_cg: shows a CG. `continue_dialog_through_cg` determines if the CG is overlaid completely and blocks the dialog, or only blocks characters and background, with the UI still visible (has to be cleared with hide_cg then)
+![grafik](https://github.com/user-attachments/assets/199b3f83-2c97-49b4-a815-5606f6bc0956)
