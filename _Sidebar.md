@@ -1,7 +1,10 @@
-💖[Using DIISIS without coding](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-DIISIS-without-coding-(Using-the-Demo-project))
+💖[Make visual novels with DIISIS](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
 ***
 📈**Getting Started**
 - [High Level Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview)
+    - [Text](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text)
+    - [Choice](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Choice)
+    - [Instruction](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction)
 - [Quick Start Guide ‐ Editor Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview)
 - [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser)
 ***
