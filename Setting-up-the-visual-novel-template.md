@@ -11,7 +11,6 @@ In the top right corner, you will find a dropdown menu.
 
 Confirm the dialogue, and **reload the editor.**
 
-
 # GameStage.tscn
 ``GameStage.tscn`` requires a bit of manual work if you adapt the template by adding more characters.
 - All ``_ready()`` signals from ``Character`` nodes need to connected to ``GameStage.remove_blocker()`` **manually** and in the scene
