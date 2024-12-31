@@ -1,7 +1,7 @@
 # Template
 I've used DIISIS in several personal projects ([ex1](https://snekofspice.itch.io/curse-you-entropia) [ex2](https://snekofspice.itch.io/she-was-swallowed-by-the-sun) [ex3](https://snekofspice.itch.io/growing-up)). This template will give you the same game structure as those visual novels, so you don't have to hassle with any coding.
 
-Upon [downloading the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin), create a folder in ``res://`` called ``game``. Then, drag all of the files contained in ``addons/diisis/templates/visual_novel`` into that new folder. The contents of this folder already contain a minimum project so you can see how a DIISIS file controls the flow of dialogue.
+[Download the plugin](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin) to get started. 
 
 Check out [Setting up the visual novel template](https://github.com/SnekOfSpice/dialog-editor/wiki/Setting-up-the-visual-novel-template) to make sure the project runs correctly.
 
