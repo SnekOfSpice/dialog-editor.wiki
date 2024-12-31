@@ -6,7 +6,18 @@
 
 ![grafik](https://github.com/user-attachments/assets/1ba23a3d-3236-46ce-b673-193396633800)
 
-### You will get a bunch of compilation errors. This is fine and expected.
+### You will get a bunch of errors. This is fine and expected.
+
+> Install errors are fine!
+
+![grafik](https://github.com/user-attachments/assets/ba5a180f-4f21-4721-9c72-15ef7ae147c2)
+
+> Compilation errors are fine!
+
+![grafik](https://github.com/user-attachments/assets/81195a13-0f13-4f77-93c4-b77493498ae1)
+
+
+
 ### Enable the plugin
 
 ![grafik](https://github.com/user-attachments/assets/d094e69a-f4f0-4d90-bc6f-194d6f0640d4)
