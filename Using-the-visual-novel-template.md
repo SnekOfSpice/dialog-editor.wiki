@@ -5,10 +5,6 @@ I've used DIISIS in several personal projects ([ex1](https://snekofspice.itch.io
 
 Check out [Setting up the visual novel template](https://github.com/SnekOfSpice/dialog-editor/wiki/Setting-up-the-visual-novel-template) to make sure the project runs correctly.
 
-# Learning DIISIS
-
-Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor.
-
 # Visual Novel Structure
 This section explains all the different folders and scenes contained within.
 
@@ -84,3 +80,8 @@ A folder I use for various icons, fonts, themes, etc.
 Call these with [instruction lines](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction) to do typical visual novel stuff.
 
 ![grafik](https://github.com/user-attachments/assets/199b3f83-2c97-49b4-a815-5606f6bc0956)
+
+
+# Learning DIISIS
+
+Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor.
