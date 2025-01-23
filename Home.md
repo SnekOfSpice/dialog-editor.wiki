@@ -2,7 +2,7 @@ Welcome to the DIISIS wiki!
 
 DIISIS /daɪsiːz/ is a dialog plugin for Godot 4, currently being developed in Godot 4.3. It comes with an editor to create the dialog structure, and a lightweight and easy-to-use complementary LineReader node, which takes in the output file and displays it in your game.
 
-This repository comes with a **[Demo Project](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-DIISIS-without-coding-(Using-the-Demo-project))** you can use to **create a visual novel without code.**
+This repository comes with a **[template](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)** you can use to **create a visual novel without code.**
 
 If you want to do more bespoke or complex things however, you will also find help in your endeavors here. At its core, DIISIS is aimed at developers that are comfortable with using Godot as an engine. If you have never created a project in Godot, I would recommend doing that first as you need to handle some (but not many) systems yourself that you might expect to be included in other dialog systems. This tradeoff comes with the upside of being able to be arbitrarily integrated into any UI or game structure you build.
 
