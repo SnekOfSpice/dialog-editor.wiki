@@ -5,7 +5,7 @@
 1. delete addon files (``addons/diisis``)
     > Watch out you don't delete your script.
 1. [reinstall](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
-    - including enabling the plugin and reloading the editor
+    - don't forget to enable the plugin again, and reload the editor afterwards
 
 # If you used the visual novel template:
 1. Remove all template-specific autoloads (Project Settings -> Globals)
