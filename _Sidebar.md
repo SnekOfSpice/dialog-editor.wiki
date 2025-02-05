@@ -13,6 +13,8 @@
 - [InlineEvaluator](https://github.com/SnekOfSpice/dialog-editor/wiki/InlineEvaluator)
 - [Facts & Conditionals](https://github.com/SnekOfSpice/dialog-editor/wiki/Facts-&-Conditionals)
 ***
+🧠 **More Knowledge**
+- [Upgrading to a new version](https://github.com/SnekOfSpice/dialog-editor/wiki/Upgrading-to-a-new-version)
+- [Shortcuts](https://github.com/SnekOfSpice/dialog-editor/wiki/Shortcuts)
+***
 🌟 [Get the plugin in Godot!](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
-
-✴️ [Upgrading to a new version](https://github.com/SnekOfSpice/dialog-editor/wiki/Upgrading-to-a-new-version)
