@@ -1,3 +1,5 @@
+> DIISIS is currently in active development and I am very disorgnaized. This wiki contains some features that are not part of the official plugin yet.
+
 Welcome to the DIISIS wiki!
 
 DIISIS /daɪsiːz/ is a dialog plugin for Godot 4, currently being developed in Godot 4.3. It comes with an editor to create the dialog structure, and a lightweight and easy-to-use complementary LineReader node, which takes in the output file and displays it in your game.
