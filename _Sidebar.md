@@ -16,5 +16,7 @@
 🧠 **More Knowledge**
 - [Upgrading to a new version](https://github.com/SnekOfSpice/dialog-editor/wiki/Upgrading-to-a-new-version)
 - [Shortcuts](https://github.com/SnekOfSpice/dialog-editor/wiki/Shortcuts)
+- [Dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns)
+- [Header](https://github.com/SnekOfSpice/dialog-editor/wiki/Header)
 ***
 🌟 [Get the plugin in Godot!](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
