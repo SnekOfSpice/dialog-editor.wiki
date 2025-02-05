@@ -11,11 +11,8 @@ If you know GDScript, this will be largely familiar to you. Instructions are mad
 All arguments receive a typing. By default (if left untyped), they will be cast to strings. Other options are `:float` and `:bool`.
 
 Some examples:
-```
-instruction_one()
-instruction_two(some_arg)
-instruction_three(is_this_real:bool, number:float, untyped, typed:string)
-```
+
+![grafik](https://github.com/user-attachments/assets/fb0d7fdf-4932-4ba8-bc7e-9158b331670b)
 
 
 ## Inserting Instructions
