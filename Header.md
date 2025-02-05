@@ -35,7 +35,7 @@ A string of characters.
 
 ### Drop Down
 
-
+You create a container for [dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns) to live in. Then you get to select which dropdown is used for the data and which of its options you send in the header.
 
 ### Boolean
 
