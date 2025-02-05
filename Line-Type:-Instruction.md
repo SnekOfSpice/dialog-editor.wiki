@@ -22,13 +22,14 @@ instruction_three(is_this_real:bool, number:float, untyped, typed:string)
 Instructions have two components: The instruction itself and an input lock.
 
 The Instruction has to follow a defined instruction you set in the previous window. The input lock before execution will block the line reader for that many seconds before executing the instruction. Similarly, the input lock after the instruction will block the line reader from going to the next line for that many seconds.
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/e1872c0a-f627-4106-9a23-cefc1ed012a8)
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/201289b7-b542-4c1a-ae49-9d1f3b047881)
+![grafik](https://github.com/user-attachments/assets/cfcd1958-81f8-4d40-b6c6-a80a51077add)
 
 
 ## Editing Existing Instructions
 In the Instruction window, you can also edit existing instructions. You can rename them, and all Instruction lines will be updated accordingly.
 You can also edit the number, names, and types of any arguments. This may lead to errors that you have to fix yourself. (Argument count or type mismatch.)
+
+![grafik](https://github.com/user-attachments/assets/53c002a8-c7cd-4e1a-b8c8-e57b14cbf2ba)
 
 
 # Instructions in the Parser
@@ -47,3 +48,15 @@ You can also use this button on any instruction to copy the appropriate function
 
 
 Within the function body, you need to handle calls to the rest of the game architecture yourself.
+
+# Reverse Instructions
+
+The function ``go_back()`` in ``LineReader`` and ``Parser`` allows you to go back up the dialogue tree to almost any previous point in time. (Until you hit a Choice).
+
+The "Reverse" toggle determines if the instruction will be executed again as you do this. Personally, I don't use them for scenic transitions like fades-to-black or chapter splash screens, but enable "reverse" for SFX or screen shakes.
+
+If you leave the reverse instruction empty, the regular instruction will be called again. If you want to override it, you can declare a custom instruction to be called instead (doesn't have to be the same function.)
+
+Reverse instructions will ignore the delay before/after execution.
+
+![grafik](https://github.com/user-attachments/assets/c7c433f9-9fd9-49aa-a657-7c0d752a5343)
