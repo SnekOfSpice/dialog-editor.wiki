@@ -1,5 +1,6 @@
-💖[Make visual novels with DIISIS](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
-- [Template Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
+💖**Make visual novels with DIISIS**
+- [Getting Started](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
+- [More Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
 ***
 📈**Getting Started**
 - [High Level Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview)
@@ -20,4 +21,4 @@
 - [Dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns)
 - [Header](https://github.com/SnekOfSpice/dialog-editor/wiki/Header)
 ***
-🌟 [Get the plugin in Godot!](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
+🌟 [**Get the plugin in Godot!**](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
