@@ -1,5 +1,5 @@
 💖**Make visual novels with DIISIS**
-- [Getting Started](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
+- [⧋Getting Started▽](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
 - [More Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
 ***
 📈**Getting Started**
