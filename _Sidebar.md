@@ -1,4 +1,5 @@
 💖[Make visual novels with DIISIS](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
+- [Template Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
 ***
 📈**Getting Started**
 - [High Level Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview)
