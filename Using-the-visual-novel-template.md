@@ -41,6 +41,10 @@ CG is a visual novel-specific term for typically full-screen renders. Pretty!
 ## characters
 `character.tscn` is a class to display a character in your visual novel. A small rundown on how to add your own can be found [here](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge#adding-your-own-characters).
 
+These nodes require a ``character_name`` to be set to display their respective emotions.
+
+![grafik](https://github.com/user-attachments/assets/768dc0f2-5c6a-4908-95b1-a02caa6e69ce)
+
 These names correspond to the names declared in the character dropdown within DIISIS.
 
 ![grafik](https://github.com/user-attachments/assets/f458aa5d-adb5-4657-b818-cc64087176d6)
