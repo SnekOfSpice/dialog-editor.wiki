@@ -39,19 +39,24 @@ Backgrounds are .png or .tscn files that can be switched to with certain [instru
 CG is a visual novel-specific term for typically full-screen renders. Pretty!
 
 ## characters
-`character.tscn` is a class to display a character in your visual novel. They are used in `game_stage.tscn`. For your own characters, make sure to adapt the `character_name` variable of the individual characters!
-
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/b3bd2394-183b-4943-9902-4369442e6cd2)
+`character.tscn` is a class to display a character in your visual novel. A small rundown on how to add your own can be found [here](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge#adding-your-own-characters).
 
 These names correspond to the names declared in the character dropdown within DIISIS.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/cb588767-d78d-4cc8-8558-d36327853bd2)
+![grafik](https://github.com/user-attachments/assets/f458aa5d-adb5-4657-b818-cc64087176d6)
 
 
 Within the `sprites` folder, you will find all the emotions that the characters in the demo express. They correspond to the respective dropdowns too. The naming scheme for character sprites is `[character name]-[emotion name]`, and the individual dropdowns (e.g. amber-emotion) are named `[character name]-emotion`. The ``character.gd`` script will automatically find the correct sprites if you follow these conventions within the project.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/dfc299aa-660b-4a16-ab91-408d75120055)
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/f61f8ce7-2521-4fd0-a607-7bc429f06093)
+**Files:**
+
+![grafik](https://github.com/user-attachments/assets/011f999d-5a43-475e-b054-bcb6ef3798fb)
+![grafik](https://github.com/user-attachments/assets/e7985d30-6638-49a9-820b-617bf70b35ae)
+
+**Syntax:**
+
+![grafik](https://github.com/user-attachments/assets/4adcb0c4-1fdb-496d-9e76-4acd0086c407)
+
 
 ## diisis_integration
 This folder comes exclusively with the plugin when you download it. It includes some files to make your life easier. ``instructions.json`` can be imported in the [Instructions window](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction#creating-instructions) and will automatically include a few helpful instructions for your visual novel. The other two scripts are used for the same purpose but they're referenced where they need to be already, so no need to touch them.
