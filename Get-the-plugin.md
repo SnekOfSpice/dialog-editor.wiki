@@ -1,4 +1,4 @@
-### Navigate to the AssetLib in Godot (4.3 or higher)
+### Navigate to the AssetLib in Godot (4.4 or higher)
 
 ![grafik](https://github.com/user-attachments/assets/84fbb5b8-f115-4a8b-9714-3a9825207240)
 
