@@ -3,7 +3,7 @@
 Lines of the Text type are what determines the bulk of the text that will be displayed in your game.
 
 ## Actor Names
-All text displayed needs to be allocated to an actor / speaker / character / whatever. To create those, go to Dropdowns in the Setup menu.
+All text displayed needs to be allocated to an actor / speaker / character / whatever. To create those, go to [Dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns) in the Setup menu.
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/955affc4-3abc-4ea8-ae8d-303c588c037f)
 
