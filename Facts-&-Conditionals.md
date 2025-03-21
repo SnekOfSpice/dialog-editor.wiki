@@ -2,13 +2,19 @@
 Facts are variables within your worldstate. They can be a character becoming known, or the player learning a key piece of information.
 
 # Creating Facts
+Facts can be named any string, are case-sentive, and cannot share names.
+
 Facts can be created / declared as you need them. When you open a fact container (you may need to toggle the check button), you can add facts. Give them a name, and the value they should *become* when that position in the dialog is reached. The message below a new fact simply informs you that the fact will be defaulted to the other value, so you get a meaningful change in worldstate for that fact.
 
 ![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/041c762f-c751-4c08-865c-7b20f9aad725)
 
 As an example, you may want to have the player character know of the color orange at some point. You declare `player.knows_orange` with `true`. Because the player doesn't know orange before that point, DIISIS will start the first page with `player.knows_orange` set to `false`.
 
-Facts can be named any string, are case-sentive, and cannot share names.
+Alternatively, you can create facts inside the Facts menu (Setup -> Facts)
+
+![grafik](https://github.com/user-attachments/assets/291fdadc-7291-4a1c-9159-3edcdb0ed8aa)
+
+
 
 ## Fact Data Types
 Facts can be either boolean (true/false) or integer. To change the data type, use the dropdown on the left.
@@ -82,10 +88,13 @@ Using the Setup -> Facts menu, you can get an overview of all facts that you hav
 
 Additionally, you can rename and delete facts again.
 
+## Default Values
+If you want to change to change the default value of a fact, you can use the facts menu. The default value is what the fact will be at runtime before anything happens to it.
+
+## Locating Facts
 Page indices with a filled purple circle ![fact-on-page](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/6bb0d932-505f-4dea-a69a-a2c638b9867b) are pages on which the fact is bound to the page itself.
 
 You can go to any item that has a fact by clicking on the address in the lower half, and then using the "go to" button to the right. Alternatively, you can double-click on the address.
 
-![grafik](https://github.com/SnekOfSpice/dialog-editor/assets/69637995/c5346941-ab0f-43ec-a782-7c3c90c86e69)
-
+![grafik](https://github.com/user-attachments/assets/e6c2d302-8e21-4a2b-8184-6fe8211032c3)
 
