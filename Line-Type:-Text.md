@@ -49,6 +49,7 @@ Typing an angle bracket `<` will instead give you other dynamic options.
 - `<advance>` Force Advance: Will advance LineReader immediately upon finishing a line of text. Can be used for pacing or to simulate characters cutting each other off. Only works when put at the end of a line of text. (Either before a new speaking part begins with `[]>` or before a `<lc>` tag)
 - `<ap>` Auto-Pause: Make the LineReader pause for a set amount of seconds.
 - `<call:FUNCNAME,arg1,arg2>` Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
+- `<comment:TEXT> Comment: Emits ``ParserEvents.comment`` with the content of the comment when that position in the text is reached.
 - `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator at the start and inserts the result. Takes in any number of arguments. Functions called this way should return a String.
 - `<lc>` Line Clear: Break up text spoken by the same character.
 - `<mp>` Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
