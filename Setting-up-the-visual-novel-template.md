@@ -12,12 +12,3 @@ In the top right corner, you will find a dropdown menu.
 ![grafik](https://github.com/user-attachments/assets/a3351c8f-4656-4b66-b7c9-167e44498e0a)
 
 Confirm the dialogue, and **reload the editor.**
-
-# GameStage.tscn
-``GameStage.tscn`` requires a bit of manual work if you adapt the template by adding more characters.
-- All ``_ready()`` signals from ``Character`` nodes need to connected to ``GameStage.remove_blocker()`` **manually** and in the scene
-- ``GameStage.blockers`` needs to be adjusted to be 1 + the number of characters
-![grafik](https://github.com/user-attachments/assets/3b30bd68-1295-45c4-a9aa-f2d851422a31)
-
-
-![grafik](https://github.com/user-attachments/assets/b10b49e9-0033-4f51-88bf-b49831806149)
