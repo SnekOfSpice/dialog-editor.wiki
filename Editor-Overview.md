@@ -25,7 +25,7 @@ Upon activating the plugin, you will find a new button in the top right corner o
 
 1. Move line (use shift to move across folders)
 1. Add line above/below: Inserts a new line of the selected line type
-1. Set the [header](link coming soon) data for this line
+1. Set the [header](https://github.com/SnekOfSpice/dialog-editor/wiki/Header) data for this line (button is hidden unless a header schema is defined)
 1. Edit [facts and conditionals](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview#facts--conditionals)
 1. Select & Action menu (copy, cut, paste)
 1. Count of references to this line from loopback (LB) and jump page (JP) in choices
