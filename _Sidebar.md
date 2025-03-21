@@ -7,8 +7,8 @@
     - [Text](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text)
     - [Choice](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Choice)
     - [Instruction](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction)
-- [Quick Start Guide ‐ Editor Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview)
-- [Quick Start Guide ‐ LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-LineReader-&-Parser)
+- [Editor Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/Editor-Overview)
+- [LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/LineReader-&-Parser)
 ***
 💥**Interactivity and Reactivity**
 - [Using ParserEvent Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals)
