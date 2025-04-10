@@ -1,6 +1,9 @@
 DIISIS allows you to parse raw text into dialog syntax, either from a file, or your clipboard. To allow this, the text needs to follow certain formatting guidelines. Currently, only text ingestion is supported. (So instructions, choices, and folders need to be created manually)
 
 
+![ingest](https://github.com/user-attachments/assets/04285161-0126-4de9-b75b-e3b185f90dd0)
+
+
 # Actor declarations
 They are separated with a space `` ``.
 
