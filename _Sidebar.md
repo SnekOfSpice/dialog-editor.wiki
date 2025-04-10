@@ -20,5 +20,6 @@
 - [Shortcuts](https://github.com/SnekOfSpice/dialog-editor/wiki/Shortcuts)
 - [Dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns)
 - [Header](https://github.com/SnekOfSpice/dialog-editor/wiki/Header)
+- [Text Ingestion]8https://github.com/SnekOfSpice/dialog-editor/wiki/Ingesting-Raw-Text)
 ***
 🌟 [**Get the plugin in Godot!**](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
