@@ -10,10 +10,22 @@ If you know GDScript, this will be largely familiar to you. Instructions are mad
 
 All arguments receive a typing. By default (if left untyped), they will be cast to strings. Other options are `:float` and `:bool`.
 
-Some examples:
+#### Dropdown Typing
+Additionally, you can type an argument as [Dropdown](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns).
+
+If you do this, the argument needs to be one of the options of the dropdown. e.g. ``some_inst(arg1:character)`` and character is a dropdown.
+
+You can permit multiple dropdowns as types with a ``||`` separator. ``some_inst(arg1:character||emotion||weather)``. Then, the instruction will be valid as long as the argument is an option in any one of the dropdowns.
+
+### Some examples:
 
 ![grafik](https://github.com/user-attachments/assets/fb0d7fdf-4932-4ba8-bc7e-9158b331670b)
 
+### Default
+
+By appending a ``?``, you can declare a default. e.g. ``sfx(name:string, random_pitch:bool?true)``
+
+When writing instructions, to fall back to the default value, use ``*``. e.g. ``sfx(explode, *)`` for Line instructions or ``<call:sfx,explode,*>`` for inline.
 
 ## Inserting Instructions
 Instructions have two components: The instruction itself and an input lock.
