@@ -1,4 +1,4 @@
-They're kinda like enumerations but you get them as strings.
+They're basically like enumerations but you get them as strings.
 
 Setup -> Dropdowns
 
