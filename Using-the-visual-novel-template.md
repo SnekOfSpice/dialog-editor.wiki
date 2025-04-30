@@ -109,4 +109,4 @@ Call these with [instruction lines](https://github.com/SnekOfSpice/dialog-editor
 
 # Learning DIISIS
 
-Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Quick-Start-Guide-%E2%80%90-Editor-Overview) to get a feeling for the dialog editor.
+Head over to the [Quick Start Guide](https://github.com/SnekOfSpice/dialog-editor/wiki/Editor-Overview) to get a feeling for the dialog editor.
