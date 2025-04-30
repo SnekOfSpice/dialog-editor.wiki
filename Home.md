@@ -1,4 +1,4 @@
-> DIISIS is currently in active development and I am very disorgnaized. This wiki contains some features that are not part of the official plugin yet.
+> DIISIS is currently in active development and I am very disorganized. This wiki contains some features that are not part of the official plugin yet, but everything that is written here is deffo on the [main branch](https://github.com/SnekOfSpice/dialog-editor/tree/main).
 
 Welcome to the DIISIS wiki!
 
