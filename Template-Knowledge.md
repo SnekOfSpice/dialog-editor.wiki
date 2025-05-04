@@ -27,3 +27,8 @@ Have assets for all your required emotions
 ![grafik](https://github.com/user-attachments/assets/2fc25e77-b8f7-475a-b50a-b211970d5149)
 
 Using the ``{}``-syntax here (``[]>character{character-emotion|neutral}:``) will call ``set_emotion()`` in ``character.gd``.
+
+# reserved names
+out of convention in my own gamedev processes, a few words are reserved within the vn template:
+- for any instruction that references backgrounds or bgm, "none" and "null" will keep whatever value is currently set there
+- "invisible" as emotion for characters will make them invisible instead of loading a sprite
