@@ -1,5 +1,8 @@
 # Instructions in the Editor
 
+**As of DIISIS 0.6 this page is completely obsolete and I'll rewrite it when I get the chance to**
+
+
 ## Creating Instructions
 Instructions are a way of adding other functionality to your dialog besides displaying text. Under the Setup tab, you can find the Instructions window.
 
