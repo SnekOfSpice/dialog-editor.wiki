@@ -1,6 +1,9 @@
 💖**Make visual novels with DIISIS**
 - [⧋Getting Started▽](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template)
-- [More Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
+- [VN Template Tutorials]
+    - [More Knowledge](https://github.com/SnekOfSpice/dialog-editor/wiki/Template-Knowledge)
+    - [Creating new characters](https://github.com/SnekOfSpice/dialog-editor/wiki/Creating-new-characters-to-the-VN-Template)
+    - [Adding new assets (bg, bgm, etc)](https://github.com/SnekOfSpice/dialog-editor/wiki/Adding-Assets-to-the-VN-Template)
 ***
 📈**Getting Started**
 - [High Level Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview)
