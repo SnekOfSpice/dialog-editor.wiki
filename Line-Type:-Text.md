@@ -46,20 +46,42 @@ Typing a square bracket `[` will prompt you with different [BBCode tags](https:/
 
 ### Other
 Typing an angle bracket `<` will instead give you other dynamic options.
-- `<advance>` Force Advance: Will advance LineReader immediately upon finishing a line of text. Can be used for pacing or to simulate characters cutting each other off. Only works when put at the end of a line of text. (Either before a new speaking part begins with `[]>` or before a `<lc>` tag)
-- `<ap>` Auto-Pause: Make the LineReader pause for a set amount of seconds.
-- `<call:FUNCNAME,arg1,arg2>` Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
-- `<comment:TEXT> Comment: Emits ``ParserEvents.comment`` with the content of the comment when that position in the text is reached.
-- `<func:FUNCNAME,arg1,arg2>` Evaluated Function: Calls FUNCNAME in InlineEvaluator at the start and inserts the result. Takes in any number of arguments. Functions called this way should return a String.
-- `<lc>` Line Clear: Break up text spoken by the same character.
-- `<mp>` Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
-- `<name:NAME>` Evaluated Name: Inserts the value of key NAME in the name map.
-- `<strpos>` String Position: Gets replaced with a blank string. When the line starts getting read, the `ParserEvents.notify_string_positions` signal will contain an array of ints that correspond to the marked positions.
-- `<ts_*>`
-    - Text speed overrides.
-        - `<ts_abs:VALUE>` sets the text speed to an absolute value.
-        - `<ts_rel:Value>` multiplies the text speed by the given value. 
-        -  This overrides LineReader.text_speed for that line chunk. (So until a new line starts with `[]>`). The resulting text speed is clamped between 1 and the highest text speed below instant. **These will have no effect when text speed is set to Instant.**
-        - They override each other and always use the LineReader's base text speed / cannot be chained. Suppose a text speed of 30, then `text <ts_abs:50>more text <ts_rel:2>even more text` would result in a text speed of [50, then 60], not [50, then 100].
-    - `<ts_reset>` resets the override set with `<ts_abs:VALUE>` or `<ts_rel:Value>`.
-- `<var:VARNAME>` Evaluated Variable: Inserts the string representation of InlineEvaluator.VARNAME
+#### `<advance>`
+Force Advance: Will advance LineReader immediately upon finishing a line of text. Can be used for pacing or to simulate characters cutting each other off. Only works when put at the end of a line of text. (Either before a new speaking part begins with `[]>` or before a `<lc>` tag)
+
+#### `<ap>`
+Auto-Pause: Make the LineReader pause for `LineReader.auto_pause_duration` of seconds.
+
+#### `<call:FUNCNAME(...)>`
+Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
+
+#### `<comment:TEXT>`
+Comment: Emits ``ParserEvents.comment`` with the content of the comment when that position in the text is reached.
+
+#### `<fact:NAME>`
+Fact: Inserts the string representation of fact NAME. true/false or integer. If you need a custom response, use the ``<func>`` tag.
+
+#### `<func:FUNCNAME(...)>`
+Evaluated Function: Calls FUNCNAME in ``LineReader.instruction_handler`` at the start and inserts the result. Takes in any number of arguments. Functions called this way should return a String.
+
+#### `<lc>`
+Line Clear: Break up text spoken by the same character.
+#### `<mp>`
+Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
+#### `<name:NAME>`
+Evaluated Name: Inserts the value of key NAME in the name map.
+#### `<strpos>`
+String Position: Gets replaced with a blank string. When the line starts getting read, the `ParserEvents.notify_string_positions` signal will contain an array of ints that correspond to the marked positions.
+#### `<ts_*>`
+Text speed overrides.
+
+`<ts_abs:VALUE>` sets the text speed to an absolute value. `<ts_rel:VALUE>` multiplies the text speed by the given value. 
+
+They override each other and always use the LineReader's base text speed / cannot be chained. Suppose a text speed of 30, then `text <ts_abs:50>more text <ts_rel:2>even more text` would result in a text speed of [50, then 60], not [50, then 100].
+
+The resulting text speed overrides LineReader.text_speed for that line chunk. (So until a new line starts with `[]>`). The resulting text speed is clamped between 1 and the highest text speed below instant. **These will have no effect when text speed is set to Instant.**
+
+`<ts_reset>` resets the override set with `<ts_abs:VALUE>` or `<ts_rel:Value>`.
+
+#### `<var:VARNAME>`
+Evaluated Variable: Inserts the string representation of ``LineReader.instruction_handler.VARNAME``
