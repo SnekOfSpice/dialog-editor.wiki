@@ -10,4 +10,4 @@ Use the sidebar to get started and get the plugin [here](https://github.com/Snek
 
 > DIISIS is currently in active development and I am very disorganized. This wiki contains some features that are not part of the AssetLib version of the plugin yet, but everything that is written here is deffo on the [main branch](https://github.com/SnekOfSpice/dialog-editor/tree/main).
 
-> Except for the stuff I haven't documented yet.
+> Except for the obsolete stuff I haven't removed from the docs yet.
