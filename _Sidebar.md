@@ -7,9 +7,11 @@
 ***
 📈**Getting Started**
 - [High Level Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/High%E2%80%90Level-Overview)
+- Line Types
     - [Text](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text)
     - [Choice](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Choice)
     - [Instruction](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Instruction)
+    - Folder
 - [Editor Overview](https://github.com/SnekOfSpice/dialog-editor/wiki/Editor-Overview)
 - [LineReader & Parser](https://github.com/SnekOfSpice/dialog-editor/wiki/LineReader-&-Parser)
 ***
