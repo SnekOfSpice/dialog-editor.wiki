@@ -7,6 +7,8 @@ DIISIS has two core components: An [editor](https://github.com/SnekOfSpice/dialo
 # Pages & Lines
 DIISIS is structured into Pages and Lines. These are rough guides for laying out the structure of your document. Generally, you want to use pages for isolated scenes, then fill them with lines.
 
+![grafik](https://github.com/user-attachments/assets/49e86174-5b70-4e3a-b52e-f7eba78e669d)
+
 Lines can have one of four types:
 * [Text](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Text): Displays text to the screen, using a bespoke syntax.
 * [Choice](https://github.com/SnekOfSpice/dialog-editor/wiki/Line-Type:-Choice): Offers choices to the player. Can also be used to implictly switch pages.
