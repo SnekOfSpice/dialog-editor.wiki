@@ -17,7 +17,7 @@
 ***
 💥**Interactivity and Reactivity**
 - [Using ParserEvent Signals](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-Event-Signals)
-- [InlineEvaluator](https://github.com/SnekOfSpice/dialog-editor/wiki/InlineEvaluator)
+- [Accessing functions and variables in DIISIS](https://github.com/SnekOfSpice/dialog-editor/wiki/Accessing-functions-and-variables-in-DIISIS)
 - [Facts & Conditionals](https://github.com/SnekOfSpice/dialog-editor/wiki/Facts-&-Conditionals)
 ***
 🧠 **More Knowledge**
