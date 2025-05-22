@@ -1,3 +1,9 @@
+
+# THIS PAGE IS DEPRICATED AND HAS BEEN SUPERCEEDED BY [Accessing functions and variables in DIISIS](https://github.com/SnekOfSpice/dialog-editor/wiki/Function-calls-from-DIISIS-to-Godot). I'M KEEPING IT HERE SO FUTURE ME CAN POINT AT THIS AND THINK ABOUT ITS SINS
+
+***
+
+
 `InlineEvaluator` is a dedicated but optional class that can be used by a LineReader to gain access to more complex behaviors. It is a node you can reference in a LineReader to make it more reactive to the gamestate.
 
 # Evaluated tags
