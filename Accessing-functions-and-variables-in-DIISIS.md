@@ -1,3 +1,9 @@
+# Boundaries
+
+Within the function bodies discussed here, you need to handle calls to the rest of the game architecture yourself. If you use the [VN template](https://github.com/SnekOfSpice/dialog-editor/wiki/Using-the-visual-novel-template), the project will include several functions already defined, with the matching game architecture to match.
+
+DIISIS *itself* doesn't know what a background music is. These are all systems you have to implement yourself if you don't use a template from the project.
+
 # Exposing Scripts
 DIISIS can call functions from two places: LineReaders and Autoloads, but those need to be exposed to DIISIS first. To do this, go to Setup > Functions & Variables.
 
