@@ -7,10 +7,6 @@ DIISIS *itself* doesn't know what a background music is. These are all systems y
 # Exposing Scripts
 DIISIS can call functions from two places: LineReaders and Autoloads, but those need to be exposed to DIISIS first. To do this, go to Setup > Functions & Variables.
 
-Once exposed, DIISIS can validate the function syntax and help with code completion!
-
-![image](https://github.com/user-attachments/assets/680cb657-edb6-403e-8a19-6e1887a2f0a7) ![help](https://github.com/user-attachments/assets/12ca4373-7e76-4bd6-a176-299cc180c492) 
-
 ## LineReader
 Somewhere in your project, you'll have a node that extends LineReader, which will contain the functions you want to call from within DIISIS. Conventionally, these would be fairly close to the root of your game. Enter the path to that script manually, or let DIISIS try to find it itself with the "Auto Search" button. **Don't forget to save the changes at the bottom.**
 
@@ -21,6 +17,12 @@ Somewhere in your project, you'll have a node that extends LineReader, which wil
 In the Autoload tab, you can also toggle any autoloads you want to be able to access functions from. This can be used to avoid code duplication if all you'd do in your LineReader is call an autoload function.
 
 ![image](https://github.com/user-attachments/assets/c839718c-1cbd-4521-a0d1-ad72c8ed9c1c)
+
+## You did it!
+
+Once exposed, DIISIS can validate the function syntax and help with code completion!
+
+![image](https://github.com/user-attachments/assets/680cb657-edb6-403e-8a19-6e1887a2f0a7) ![help](https://github.com/user-attachments/assets/12ca4373-7e76-4bd6-a176-299cc180c492) 
 
 # Return types & acceding
 
@@ -59,3 +61,11 @@ You can hold ctrl and click on any variable or function in DIISIS and Godot will
 
 # Restrictions
 Only arguments of type String, float, int, and bool are currently supported. Untyped arguments are defaulted to be Strings.
+
+![image](https://github.com/user-attachments/assets/32c6d66c-4d42-4076-8594-4d4b27258752)
+![image](https://github.com/user-attachments/assets/cde71603-8250-4132-b7a8-85d0f31b653e)
+
+![image](https://github.com/user-attachments/assets/d81281cd-240e-4e5d-abbe-7d480c760f2a)
+![image](https://github.com/user-attachments/assets/10e0e7d1-2ef8-4785-95c8-d16362e8400b)
+
+
