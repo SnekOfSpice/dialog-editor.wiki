@@ -50,3 +50,6 @@ For further reading on tags, see [here](https://github.com/SnekOfSpice/dialog-ed
 # Helpful tips
 
 You can hold ctrl and click on any variable or function in DIISIS and Godot will pull up the respective script and place within the script, provided the script editor is open. (If you're currently in 2D view for example, this doesn't work)
+
+# Restrictions
+Only arguments of type String, float, int, and bool are currently supported. Untyped arguments are defaulted to be Strings.
