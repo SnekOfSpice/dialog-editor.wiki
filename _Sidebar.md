@@ -26,5 +26,6 @@
 - [Dropdowns](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns)
 - [Header](https://github.com/SnekOfSpice/dialog-editor/wiki/Header)
 - [Text Ingestion](https://github.com/SnekOfSpice/dialog-editor/wiki/Ingesting-Raw-Text)
+- [Adding argument restrictions to functions](https://github.com/SnekOfSpice/dialog-editor/wiki/Adding-argument-restrictions-to-functions)
 ***
 🌟 [**Get the plugin in Godot!**](https://github.com/SnekOfSpice/dialog-editor/wiki/Get-the-plugin)
