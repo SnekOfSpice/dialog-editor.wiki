@@ -67,7 +67,7 @@ Evaluated Function: Calls FUNCNAME in ``LineReader.instruction_handler`` at the 
 #### `<lc>`
 Line Clear: Break up text spoken by the same character.
 #### `<mp>`
-Manual Pause: The text field will stop displaying text until user input is received. It will not be cleared upon advancing.
+Manual Pause: The body label will stop displaying text until ``LineReader.request_advace()`` successfully requests the advancement. The body label will not be cleared upon advancing.
 #### `<name:NAME>`
 Evaluated Name: Inserts the value of key NAME in the name map.
 #### `<strpos>`
@@ -81,7 +81,7 @@ They override each other and always use the LineReader's base text speed / canno
 
 The resulting text speed overrides LineReader.text_speed for that line chunk. (So until a new line starts with `[]>`). The resulting text speed is clamped between 1 and the highest text speed below instant. **These will have no effect when text speed is set to Instant.**
 
-`<ts_reset>` resets the override set with `<ts_abs:VALUE>` or `<ts_rel:Value>`.
+`<ts_reset>` resets the override set with `<ts_abs:VALUE>` or `<ts_rel:VALUE>`.
 
 #### `<var:VARNAME>`
-Evaluated Variable: Inserts the string representation of ``LineReader.instruction_handler.VARNAME``
+Evaluated Variable: Inserts the string representation of that variable in the respective LineReader script or autoload.
