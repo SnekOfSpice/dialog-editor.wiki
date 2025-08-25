@@ -1,13 +1,13 @@
-DIISIS allows you to parse raw text into dialog syntax, either from a file, or your clipboard. To allow this, the text needs to follow certain formatting guidelines. Currently, only text ingestion is supported. (So instructions, choices, and folders need to be created manually)
+DIISIS allows you to parse raw text into your working file. This can happen on two levels: File-level importing or line-level ingestion. Importing (File > Import) allows you to take a bit of raw text and build an entirely new DIISIS file around it, or update your existing one. The second case, is ingestion - which I use much more regularly. For ingestion, any Text Line can take text from a file or your clipboard, and transform it into valid DIISIS syntax. To allow this, the text needs to follow certain formatting guidelines.
 
 
-![ingest](https://github.com/user-attachments/assets/04285161-0126-4de9-b75b-e3b185f90dd0)
+![ingestionnn](https://github.com/user-attachments/assets/cdf00f5a-9862-456c-97a9-234bca78eb02)
 
 
 # Actor declarations
-They are separated with a space `` ``.
+Inside your project, you will usually have one unchanging set of actors. You can declare them in Utility > Ingestion Actors (Ctrl + I) with the following syntax:
 
-The CONTENT section expects actors to be declared with a colon separating them.
+They are separated with a space `` ``.
 
 Syntax is added as needed so these are all valid actor declarations:
 
@@ -21,57 +21,15 @@ Syntax is added as needed so these are all valid actor declarations:
 
 etc...
 
+<img width="421" height="178" alt="image" src="https://github.com/user-attachments/assets/784b0d21-7a39-4bcf-9d96-1f8351c22fbd" />
 
-# Lines
-## Ingestion
-under text actions
 
-![grafik](https://github.com/user-attachments/assets/4750fbcf-3bfe-4915-a451-f9719be00038)
+You can also try and have DIISIS auto-generate these based on your [dropdown setup](https://github.com/SnekOfSpice/dialog-editor/wiki/Dropdowns).
 
-## syntax
-- ``CONTENT`` to begin the content
-## example
-```
-a: amber
-n: narrator
+Alternatively, you can override these settings by writing out an actor declaration, newline "LINE" and then the content as usual. Then you have to declare all the actors however, even those that do not change.
 
-CONTENT
-a: this line will be ingested and inserted into the text box!
-n: uwu
-n: uwuwuwu
+![custom](https://github.com/user-attachments/assets/290cd5d7-c6f3-40fd-bc71-cffb0c636340)
 
-```
 
-# Pages
-## Ingestion
-under file
 
-![grafik](https://github.com/user-attachments/assets/e3e05732-5a07-4db6-8416-f6a24a0c9851)
 
-## syntax
-- ``END ACTORS`` to end the actor declaration. 
-- ``PAGE`` to separate pages
-- ``CONTENT`` to declare a line
-## example
-```
-a: amber
-n: narrator
-END ACTORS
-
-CONTENT
-a: this first line will be ingested
-n: uwu
-n: uwuwuwu
-
-CONTENT
-n: This is a second line
-h: wow im not defined
-a: uuuuuuuuu
-
-PAGE
-
-CONTENT
-n: a second page
-n: waow
-
-```
