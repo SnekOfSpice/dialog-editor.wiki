@@ -55,6 +55,9 @@ Auto-Pause: Make the LineReader pause for `LineReader.auto_pause_duration` of se
 #### `<call:FUNCNAME(...)>`
 Called Function: Calls FUNCNAME in InlineEvaluator when that position in the text is reached. Takes in any number of arguments.
 
+#### `<clname:NAME>`
+Chatlog Name.
+
 #### `<comment:TEXT>`
 Comment: Emits ``ParserEvents.comment`` with the content of the comment when that position in the text is reached.
 
