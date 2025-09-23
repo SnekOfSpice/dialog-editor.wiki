@@ -8,26 +8,34 @@ under file
 ## syntax
 - ``END ACTORS`` to end the actor declaration. 
 - ``PAGE`` to separate pages
-- ``CONTENT`` to declare a line
+- ``LINE`` to declare a line
 ## example
 ```
 a: amber
 n: narrator
 END ACTORS
 
-CONTENT
+LINE
 a: this first line will be ingested
 n: uwu
 n: uwuwuwu
 
-CONTENT
+LINE
 n: This is a second line
 h: wow im not defined
 a: uuuuuuuuu
 
+LINE i
+>function()
+<reverse_function()
+
+LINE c
+>a choice
+>b choice
+
 PAGE
 
-CONTENT
+LINE
 n: a second page
 n: waow
 
