@@ -9,6 +9,7 @@ under file
 - ``END ACTORS`` to end the actor declaration. 
 - ``PAGE`` to separate pages
 - ``LINE`` to declare a line
+    - Append i/c/f to mark a line as instruction / choice / folder. Appending ``t`` for text lines is optional but possible
 ## example
 ```
 a: amber
