@@ -64,6 +64,10 @@ Comment: Emits ``ParserEvents.comment`` with the content of the comment when tha
 #### `<fact:NAME>`
 Fact: Inserts the string representation of fact NAME. true/false or integer. If you need a custom response, use the ``<func>`` tag.
 
+
+#### `<fbrf:FUNCNAME(...)>`
+Full Body Replacement Function. Use as the **only** text inside a text line to instead replace the text body with the return value of the function. The return value must still follow diisis formatting.
+
 #### `<func:FUNCNAME(...)>`
 Evaluated Function: Calls FUNCNAME in ``LineReader.instruction_handler`` at the start and inserts the result. Takes in any number of arguments. Functions called this way should return a String.
 
